@@ -1,55 +1,54 @@
 # Hi, I'm Joakim 👋
 
-📍 **Nykoping, Sweden** | 💻 **Fullstack developer** | 🛍️ **Founder of Sizable**
+📍 **Nyköping, Sweden** · 💻 **Full-stack developer, 10+ years** · 🛍️ **Founder of [Sizable](https://sizable.se/)** · 🌐 **[joakimjohansson.se](https://joakimjohansson.se/)**
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/-Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+I build software with several AI agents working in parallel (Claude Code, Codex and T3 Code), and I review everything they ship.
 
-> I like building at the intersection of software and hardware. That is a big part of why I enjoy running Sizable: it lets me combine ecommerce, systems thinking, electronics, and practical problem-solving in one place.
+## What I'm building
 
-🛒 **[sizable.se](https://sizable.se/)** - I built the custom ecommerce platform behind my own electronics store, serving customers across Sweden. It runs on Cloudflare's edge stack and powers daily operations, catalog management, and order flows in production. For me, it is the perfect mix of software, hardware, business, and hands-on building.
+- 🛒 **[Sizable](https://sizable.se/)** - A complete e-commerce platform, built from scratch: storefront, admin, payments and shipping in one system. It runs an electronics store for hobbyists, with 3,700+ orders shipped and 4.8/5 on [Trustpilot](https://se.trustpilot.com/review/sizable.se).
+- 📒 **[Enkelsynk](https://enkelsynk.se/)** - Sales from Shopify, Quickbutik and Sizable, straight into the books.
+- 🗳️ **[PollWell](https://github.com/webjocke/pollwell)** - Live polls for company events, answered from the audience's phones.
+- 🧠 **[Agent skills](https://github.com/webjocke/skills)** - Reusable skills for coding agents, in the open Agent Skills format.
 
-🌐 **[joakimjohansson.se](https://joakimjohansson.se/)** - my corner of the internet.
+## How I work
 
-## What I'm Doing
+- **T3 Code** runs many agent threads side by side, each in its own git worktree.
+- **Claude Code** is the main agent. **Codex** takes parallel work and gives second opinions.
+- **MCP** gives the agents access to issue trackers, design and docs.
+- Every repository has an **AGENTS.md**: conventions, how to test, and what an agent must never do.
+- **Hooks** format every file an agent edits.
 
-- Building and running the custom ecommerce platform behind `sizable.se`
-- Working with both software and hardware, from web systems and automation to electronics-related projects
-- Building and shipping useful tools across TypeScript, JavaScript, Python, and C#
-- Turning manual workflows into small products, automations, and internal tools
-- Exploring web apps, Home Assistant, embedded projects, and agent-friendly tooling
+The whole setup is on [joakimjohansson.se](https://joakimjohansson.se/#setup). Borrow whatever fits yours.
 
-## Current project
+## Stack
 
-### Business, Web and Automation
+**AI** · T3 Code · Claude Code · Codex · MCP\
+**Code** · TypeScript · C# · .NET · Go · C++ · Arduino · PHP\
+**Web** · Effect · Bun · React · Next.js · Node\
+**Data** · PostgreSQL · MSSQL · RabbitMQ\
+**Ops** · Docker · Linux · Ansible · Azure · Cloudflare
 
-- 🤝 **[Bluemine](https://github.com/Bluemine-Group/Bluemine)** - Browser extension for Chrome and Firefox that enhances Redmine with UX improvements, command palette workflows, and team productivity features.
-- 🗳️ **[pollwell](https://github.com/webjocke/pollwell)** - Open source poll platform built on Cloudflare Workers and Durable Objects.
-- 🖼️ **[OverlayBatch](https://github.com/webjocke/OverlayBatch)** - Batch tool for applying an overlay image to every image in a folder.
-- 🖨️ **[product-label-print-server](https://github.com/webjocke/product-label-print-server)** - REST service that generates and prints product labels for a Brother label printer.
-- 💼 **[csv-to-sie](https://github.com/webjocke/csv-to-sie)** - Browser-based converter from Shopify Payments CSV exports to Fortnox-compatible SIE files.
-- 🧩 **[sizable-frontend-npm-package-builder](https://github.com/webjocke/sizable-frontend-npm-package-builder)** - Utility for bundling shared npm modules into a legacy frontend setup.
-- 🧑‍💼 **[next-portfolio](https://github.com/webjocke/next-portfolio)** - Next.js portfolio playground and personal site experiments.
-- 🌍 **[eu-unemployment-rates](https://github.com/webjocke/eu-unemployment-rates)** - Small web app for exploring unemployment rates across EU countries.
-- 🏠 **[google-photos-home-assistant-lovelace](https://github.com/webjocke/google-photos-home-assistant-lovelace)** - Lovelace slideshow card for displaying Google Photos albums in Home Assistant.
+## More open source
 
-### Legacy
+- 🤝 **[Bluemine](https://github.com/Bluemine-Group/Bluemine)** - Browser extension for Chrome and Firefox that adds a command palette and UX improvements to Redmine.
+- 💼 **[csv-to-sie](https://github.com/webjocke/csv-to-sie)** - Converts Shopify Payments CSV exports to Fortnox-compatible SIE files, in the browser.
+- 🖼️ **[OverlayBatch](https://github.com/webjocke/OverlayBatch)** - Applies an overlay image to every image in a folder.
+- 🌐 **[joakimjohansson.se](https://github.com/webjocke/joakimjohansson.se)** - The source of my website.
+- 🏠 **[google-photos-home-assistant-lovelace](https://github.com/webjocke/google-photos-home-assistant-lovelace)** - Lovelace slideshow card for Google Photos albums in Home Assistant.
 
-- 🚗 **[Python-CAN-bus-to-Keypresses](https://github.com/webjocke/Python-CAN-bus-to-Keypresses)** - Listens to CAN bus data over serial and turns it into keyboard input.
-- 🕹️ **[multiClick](https://github.com/webjocke/multiClick)** - Arduino library for detecting single, double, and long button presses.
-- 🎮 **[Game38](https://github.com/webjocke/Game38)** - 2D fighting game built with C++ and SFML.
-- 🤖 **[EtimoBot](https://github.com/webjocke/EtimoBot)** - Python bot made for the Etimo competition.
+<details>
+<summary>Older projects</summary>
 
-## GitHub Activity
+- 🖨️ **[product-label-print-server](https://github.com/webjocke/product-label-print-server)** - REST service that generates and prints product labels on a Brother label printer.
+- 🚗 **[Python-CAN-bus-to-Keypresses](https://github.com/webjocke/Python-CAN-bus-to-Keypresses)** - Listens to CAN bus data over serial and turns it into key presses.
+- 🕹️ **[multiClick](https://github.com/webjocke/multiClick)** - Arduino library for single, double and long button presses.
+- 🎮 **[Game38](https://github.com/webjocke/Game38)** - 2D fighting game in C++ and SFML.
+- 🤖 **[EtimoBot](https://github.com/webjocke/EtimoBot)** - Python bot for the Etimo competition.
+- 🌍 **[eu-unemployment-rates](https://github.com/webjocke/eu-unemployment-rates)** - Explore unemployment rates across EU countries.
 
-![GitHub Contribution Graph](https://ghchart.rshah.org/webjocke)
+</details>
 
-## Philosophy
+## Find me
 
-> Build useful things, learn in public, and keep moving. I like software that solves a concrete problem and still feels fun to make.
+🌐 [joakimjohansson.se](https://joakimjohansson.se/) · 💼 [LinkedIn](https://www.linkedin.com/in/webjocke/) · 𝕏 [@webjocke](https://x.com/webjocke) · 📷 [Instagram](https://instagram.com/webjocke) · ✉️ [me@joakimjohansson.se](mailto:me@joakimjohansson.se)
